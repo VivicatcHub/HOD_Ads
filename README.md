@@ -3,12 +3,12 @@
 [![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white)](https://vite.dev)
 [![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
-[![Vercel](https://img.shields.io/badge/Vercel-en%20ligne-000000?logo=vercel&logoColor=white)](https://hod-ads.vercel.app)
+[![Vercel](https://img.shields.io/badge/Vercel-en%20ligne-000000?logo=vercel&logoColor=white)](https://hod-ads.fdh.lol)
 
 Générateur d'affiches pour les évènements de l'association Heaven of Dice.
 
 > [!TIP]
-> En ligne : **https://hod-ads.vercel.app**
+> En ligne : **https://hod-ads.fdh.lol**
 
 Chaque affiche est le couvercle d'une boîte de jeu de la collection HOD : couleur du pôle en aplat, motif propre au pôle, phénix HOD, bandeau de pictos (date ou récurrence, horaires, lieu, entrée).
 
